@@ -12,6 +12,13 @@ published: true
 
 面白かったのは、**使う道具も手順も、ほとんど指示していない**こと。OrcaSlicer を使うことも、Muse が自分で決めていた。
 
+## Muse とは
+
+Muse は Meta のパーソナル AI エージェント。チャットでやりたいことを伝えると、専用の Linux 環境やブラウザーを使って、複数の手順が必要な作業を進めてくれる。[Muse 公式サイト](https://ai.meta.com/muse/)
+
+![Muse のキャラクター Jolly](/images/muse-3dprint-makerworld/muse-jolly.jpg)
+*Muse のキャラクター、Jolly。[画像出典：Meta](https://about.fb.com/wp-content/uploads/2026/10/Muse-16x9-SG.png)*
+
 ## 自分が出した指示はこれだけ
 
 実際に送ったメッセージは、だいたいこんな感じ。
