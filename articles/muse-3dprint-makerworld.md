@@ -42,7 +42,15 @@ Muse は Meta のパーソナル AI エージェント。チャットでやり�
 *ケースの内寸は 61.21 × 81.37 mm。図の 60.81 × 80.97 mm はプレートの外寸で、円の中の数字はチューブの直径。*
 
 ![スペーサープレートのレンダリング](/images/muse-3dprint-makerworld/render.png)
-*仮登録に使ったレンダリング画像。印刷後に実物写真へ差し替える予定。*
+*MakerWorld の仮登録に使ったレンダリング画像。*
+
+## 印刷して使ってみた
+
+印刷したプレートをケースの底に敷いて、穴に歯磨き粉のチューブを立てた。
+
+![ケースにセットしたスペーサープレート](/images/muse-3dprint-makerworld/printed-spacer.jpg)
+
+![スペーサープレートに歯磨き粉のチューブを立てたところ](/images/muse-3dprint-makerworld/toothpaste-in-use.jpg)
 
 ## 次やるなら、こう伝える
 
