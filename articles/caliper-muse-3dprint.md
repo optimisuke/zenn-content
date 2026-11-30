@@ -3,7 +3,7 @@ title: "ノギスを持ってMuseと街に出よう"
 emoji: "📏"
 type: "tech"
 topics: ["3dプリンタ", "bambulab", "makerworld", "ai", "muse"]
-published: false
+published: true
 ---
 
 印刷したものを、置きたかったところに入れる。すっ。ぴったり。
