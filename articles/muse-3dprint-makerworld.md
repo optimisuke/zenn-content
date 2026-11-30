@@ -19,7 +19,7 @@ Muse は Meta のパーソナル AI エージェント。チャットでやり�
 ![Muse のキャラクター Jolly](/images/muse-3dprint-makerworld/muse-jolly.jpg)
 *Muse のキャラクター、Jolly。[画像出典：Meta](https://about.fb.com/wp-content/uploads/2026/10/Muse-16x9-SG.png)*
 
-## 自分が出した指示はこれだけ
+## Muse に送ったメッセージ
 
 実際に送ったメッセージは、だいたいこんな感じ。
 
@@ -52,7 +52,7 @@ Muse は Meta のパーソナル AI エージェント。チャットでやり�
 
 ![スペーサープレートに歯磨き粉のチューブを立てたところ](/images/muse-3dprint-makerworld/toothpaste-in-use.jpg)
 
-## 次やるなら、こう伝える
+## 頼んでみてわかったこと
 
 1. **完成形を先に言う**。「何に使うか」「何に合わせるか」「プリンターの機種」まで伝えれば、道具や手順は任せられた。
 2. **寸法は写真で渡す**。手書きスケッチに数値を書けば伝わった。測り間違いも一言で訂正できた。
