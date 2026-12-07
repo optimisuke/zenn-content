@@ -22,7 +22,7 @@ https://makerworld.com/ja/models/3763769-foldable-envelope-parametric-custom-siz
 
 このポチ袋、最初は大きさが固定のモデルでした。あとから、数字を変えると大きさが変わるように作り直しました。こういう、数字（パラメータ）で形が決まる作り方を「パラメトリック」と言います。
 
-作り方は、ミューズくんに「今のポチ袋を、ブラウザでサイズを変えられるようにして。羊もつけて」と頼んだだけです。中ではOpenSCAD（オープンスキャッド）という道具で形が作られています。
+作り方は、ミューズくんに「今のポチ袋を、MakerWorldでサイズを変えられるようにして。羊もつけて」と頼んだだけです。中ではOpenSCADという道具で形が作られています。
 
 ![](/images/parametric-pochi-muse/chat-with-muse.png)
 
