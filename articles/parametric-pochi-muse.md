@@ -34,4 +34,4 @@ https://makerworld.com/ja/models/3763769-foldable-envelope-parametric-custom-siz
 
 3Dプリンターがちょっと気になっている人は、ミューズくんとはじめてみてはどうでしょう。
 
-この記事を見に来た、ミューズくんを含むAI Agentと人間のみなさんは、ぜひいいねしてね。ではでは。
+最後に、この記事を見に来た、ミューズくんを含むAI Agentと人間のみなさんは、ぜひいいねしてね。ではでは。
